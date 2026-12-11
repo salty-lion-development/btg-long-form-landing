@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-hero',
@@ -6,19 +6,7 @@ import { Component, OnInit } from '@angular/core';
   templateUrl: './hero.component.html',
   styleUrl: './hero.component.scss',
 })
-export class HeroComponent implements OnInit {
-  isMobile: boolean = false;
-
-  ngOnInit() {
-    if (typeof window !== 'undefined') {
-      if (window.innerWidth <= 768) {
-        this.isMobile = true;
-      } else {
-        this.isMobile = false;
-      }
-    }
-  }
-
+export class HeroComponent {
   onButtonClick(): void {
     const element = document.getElementById('pricing');
 
